@@ -23,7 +23,7 @@ a{color:#8a6d1d}
 .tagline{font-family:var(--disp);font-style:italic;color:var(--gold2);margin:10px 0 14px}
 .lede{max-width:640px;margin:0 auto 22px;color:#e9e2d2}
 .band .lede{color:#4a4034;margin-left:0;margin-right:auto}
-.band{padding:46px 18px}
+.band{padding:46px 0}
 .band.first{padding-top:38px}
 .band.alt{background:var(--sand)}
 .wrap{max-width:1060px;margin:0 auto;padding:0 18px}
