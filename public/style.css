@@ -26,7 +26,7 @@ a{color:#8a6d1d}
 .band{padding:46px 18px}
 .band.first{padding-top:38px}
 .band.alt{background:var(--sand)}
-.wrap{max-width:1060px;margin:0 auto}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
 .band h2,.ptitle{font-family:var(--disp);color:var(--coal);margin:0 0 14px;font-size:clamp(1.5rem,4vw,2.1rem)}
 .band p{max-width:760px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
@@ -44,7 +44,7 @@ a{color:#8a6d1d}
 .cform input,.cform select,.cform textarea{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
 .note{font-size:.9rem;color:#6a5d48;margin-top:22px}
 .map{margin-top:8px}
-.site footer{background:var(--coal);color:#d8cfba;margin-top:30px}
+footer.site{background:var(--coal);color:#d8cfba;margin-top:30px}
 .foot{padding:26px 18px 30px}
 .foot p{margin:6px 0;max-width:none}
 .fname{font-family:var(--disp)}
