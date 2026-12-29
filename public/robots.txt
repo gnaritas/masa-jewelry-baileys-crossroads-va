@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://masa-jewelry-baileys-crossroads-va.firstdayopen.com/sitemap.xml
