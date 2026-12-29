@@ -1,0 +1,54 @@
+{
+ "slug": "masa-jewelry-baileys-crossroads-va",
+ "biz": "Masa Jewelry",
+ "detail_name": "Masa Jewelry by Dearborn Jewelry \\u0026 Gold Factory",
+ "matched_name": "Masa Jewelry by Dearborn Jewelry & Gold Factory",
+ "matched_addr": "5900-A Leesburg Pike, Falls Church, VA 22041",
+ "fid": "0x89b7b3f507fd66ef:0x4a0a1ac1fff57974",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-28T20:11:58-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiKs9yO1vH_8w0FFg6Pra6MKYzYQ57SZe20EEteaFBsYQbFGhdyHXxb6bi-zdxyNZXjOaKFkWpIx7m-J8JX6-3wMlp7gtVsW6Dpg6XoByBbY5nR2u7Za3ilxHxQW8pHLZD4Dh9IPrJR1B44=w900-h675-p-k-no",
+   "bytes": 49750,
+   "w": 900,
+   "h": 675,
+   "sha256": "78568bfc58d44422"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WijFteV0srODNaoewjF9sqcydB8sfYWNFaLaIqZZwAXEvWMPmUu6Blc4rcfWzpIGlEe0pF26p5iG6fUgFWBzvw1FrV1UQ15RvcIBIZ0HvBEQCLgL2KFpC8NGYP1Kpl2Zxxg9MPD2zgriv63=w900-h675-p-k-no",
+   "bytes": 193118,
+   "w": 900,
+   "h": 675,
+   "sha256": "fc08371ddf7a53ed"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjxMQ0aTtrqxcTjuysctMuArA9c88fW9-R9sV1RYkbQyoKzHto7p0tpPKaOKjR2oXDH8uLmj692_3BKi2VMNE3oEthDC9VHm0HzCoxnMr6uyZkFNg2HSgVluaYbg4Am5HMKtBGUQglhJFe3=w900-h675-p-k-no",
+   "bytes": 186453,
+   "w": 900,
+   "h": 675,
+   "sha256": "f7ea9cdc2b2a7dae"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjDWg-kwtpBQUUN40tMDd2cNJcs8yBGE7XIAWnOkK5UIhAXWaX6ZzJWOGp1ksCx4457KLpDEAIrn59ywg9a6Hez-5MB8Zhr2u_hEfEQhmgQfSYkDiNAnnO2CcsgC3xSjM-8rUbTlf4VfNci=w900-h675-p-k-no",
+   "bytes": 98455,
+   "w": 900,
+   "h": 675,
+   "sha256": "e16449984d5ced42"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZ2WpuzdOAKmDvsnh4luvMf23unRSrqvcpqgrbf6Ajk-SvVITjSZF0pTsqzfp8Of_NKqK_XzfVA9QjSaF8c6ePnmV5HDOiRej6w_beqbB0vUSCZTsCLuc6MevQHPuDEta3DBUzw1tJDjM=w900-h675-p-k-no",
+   "bytes": 103767,
+   "w": 900,
+   "h": 675,
+   "sha256": "085b32879a68df8b"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
